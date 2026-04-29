@@ -1,0 +1,10 @@
+# College Chatbot (Vercel Ready)
+
+## Run locally
+npm install
+npm run dev
+
+Open http://localhost:3000
+
+## Deploy
+Push to GitHub and import into Vercel. No extra backend needed.
